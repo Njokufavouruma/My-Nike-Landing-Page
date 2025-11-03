@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  @import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+}
+
+.main {
+  font-family: "Inter", sans-serif;
+  background-color: rgba(128, 128, 128, 0.336);
+  height: 100vh;
+  width: 100%;
+}
+
+.nav {
+  height: 100px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 50px;
+  justify-content: space-between;
+}
+
+.logo {
+  height: 5rem;
+  width: 5rem;
+}
+
+ul {
+  font-size: 17px;
+  font-weight: 600;
+  display: flex;
+  gap: 2rem;
+}
+
+ul li {
+  list-style: none;
+}
+
+.icons {
+  margin-right: 40px;
+  font-size: 21px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.hero {
+  display: flex;
+  flex-direction: row;
+}
+
+.content-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.content-left h3 {
+  margin: 1rem 4rem;
+  max-width: 40%;
+  color: rgba(0, 0, 0, 0.541);
+}
+
+.content-left h1 {
+  font-size: 3rem;
+  text-transform: uppercase;
+  max-width: 40%;
+  margin: 1rem 4rem;
+}
+
+.content-left p {
+  font-size: 1.5rem;
+  font-weight: 400;
+  max-width: 40%;
+  margin: 1rem 4rem;
+}
+
+button {
+  color: white;
+  font-size: 1.5rem;
+  background-color: black;
+  padding: 1rem 4rem;
+  border: none;
+  border-radius: 5rem;
+  border-top-left-radius: 0;
+  margin: 2rem 4rem;
+  display: flex;
+  height: 3rem;
+  width: 30%;
+  margin: 2rem 4rem;
+  align-items: center;
+}
+
+.content-right {
+  height: 100%;
+  width: 60%;
+  padding: 110px 100px;
+  white-space: nowrap;
+  overflow-x: auto;
+}
+
+.content-right::-webkit-scrollbar {
+  display: none;
+}
+
+.product {
+  height: 370px;
+  width: 250px;
+  background-color: #1011;
+  position: relative;
+  box-shadow: 0 5px 10px rgba(17, 0, 17, 0.3);
+  display: inline-block;
+  margin-right: 20px;
+}
+
+.product img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+  position: absolute;
+  bottom: 20%;
+}
+
+.product h3 {
+     font-size: 18px;
+    text-transform: capitalize;
+    position: absolute;
+    bottom: 28%;
+}
+
+.category {
+     font-size: 18px;
+    text-transform: capitalize;
+    position: absolute;
+    bottom: 20%;
+}
+
+.color {
+     font-size: 18px;
+    text-transform: capitalize;
+    position: absolute;
+    bottom: 15%;
+}
+
+.amount {
+     font-size: 18px;
+     font-weight: 600;
+    text-transform: capitalize;
+    position: absolute;
+    bottom: 5%; 
+}
